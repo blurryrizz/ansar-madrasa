@@ -24,3 +24,8 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
+
+
+## Deployment
+
+See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for the Hostinger + Supabase production setup, environment variables, SPA routing, and security checklist. Copy `.env.example` to `.env.local` for local configuration. Never commit real credentials.
